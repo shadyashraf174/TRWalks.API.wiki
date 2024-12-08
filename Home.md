@@ -31,5 +31,3 @@
 
 <p><u><strong>TRWalks</strong></u>&nbsp;for applications promoting the beauty of Tomsk&#39;s walking trails.<br />
 <br />
-[[Setting Up the Environment for Web API Development]]<br />
-[[Create New ASP.NET Core Web API &amp; Domain Models]]</p>
