@@ -1,4 +1,5 @@
 [[What Are DTOs?]]
+
 Understand Data Transfer Objects (DTOs) and their role in separating the internal domain model from external API requests and responses. Learn why DTOs are essential for maintaining a clean and secure architecture.
 
 [[Working with DTOs]]
