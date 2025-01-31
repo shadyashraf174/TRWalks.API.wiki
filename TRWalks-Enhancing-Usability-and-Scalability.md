@@ -11,7 +11,7 @@ Advanced API Development Techniques
 
 ---
 
-### 2. Implementing Advanced Query Features**
+### **2. Implementing Advanced Query Features**
 
 ### 2.1 [[Filtering]]
 
