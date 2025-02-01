@@ -110,7 +110,7 @@
  &nbsp; &nbsp; &nbsp;[[System architecture]]<br /> 
  &nbsp; &nbsp; &nbsp;[[Diagrams]]<br /> 
  &nbsp; &nbsp; &nbsp;[[Database schema]]<br /> 
- &nbsp; &nbsp; &nbsp;[[User Stories and Use Cases]]</strong></p> stories or use cases]]</strong></p> 
+ &nbsp; &nbsp; &nbsp;[[User Stories and Use Cases]]</p> 
 
  <p>The development of TRWalks is documented in a series of steps, each focusing on a specific aspect of the API:</p> 
  <ol start="1"> 
